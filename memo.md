@@ -20,3 +20,11 @@ format_event
 予定1件（辞書）
 09:00-18:00 研修 @オンラインの形の⽂字列
 1件を1⾏の⽂字列にする
+
+
+## 第3回 午前
+1ページ開いたときの往復の数（およそ）: 534Req 回
+curl -I の1行目: HTTP/2 200
+無いページの1行目: HTTP/2 404
+API の full_name: "hoshikir-svg/reskilling-practice"
+pushed_at: 2026-12-09T01:31:49Z
